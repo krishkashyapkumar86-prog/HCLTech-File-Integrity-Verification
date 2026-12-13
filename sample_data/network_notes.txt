@@ -1,0 +1,3 @@
+Sample Network Notes
+1. Use approved secure networks.
+2. Report suspicious activity to the security team.

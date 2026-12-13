@@ -1,0 +1,6 @@
+Project: File Integrity Verification System
+Course context: HCLTech Cyber Analyst
+Prepared as: Educational mini-project submission package
+Run: python src/file_integrity.py baseline
+Then: python src/file_integrity.py verify
+Note: Review and personalize the report and screenshots before submission.

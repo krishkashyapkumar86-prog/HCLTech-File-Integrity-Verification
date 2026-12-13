@@ -1,0 +1,4 @@
+2026-12-13 14:51:39,255 | INFO | Baseline created for /mnt/data/HCL_File_Integrity_Verification_Project/sample_data (3 files)
+2026-12-13 14:51:43,279 | INFO | Verification completed: modified=0 missing=0 added=0
+2026-12-13 14:51:47,777 | INFO | Verification completed: modified=1 missing=0 added=0
+2026-12-13 14:51:52,858 | INFO | Baseline created for /mnt/data/HCL_File_Integrity_Verification_Project/sample_data (3 files)

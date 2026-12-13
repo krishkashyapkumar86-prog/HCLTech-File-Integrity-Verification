@@ -1,0 +1,20 @@
+{
+    "tool": "File Integrity Verification System",
+    "algorithm": "SHA-256",
+    "created_utc": "2026-12-13T14:51:52.857436+00:00",
+    "target_folder": "/mnt/data/HCL_File_Integrity_Verification_Project/sample_data",
+    "files": {
+        "asset_inventory.csv": {
+            "sha256": "69b6a29ee8f4ed8e81c1aa5a1787ade02e17d30a7c1d684b953398da7c80d788",
+            "size_bytes": 90
+        },
+        "employee_policy.txt": {
+            "sha256": "92333bf511fc7296dec2009fb1c27bd0a922ff39285d3ea7b6402257278e5971",
+            "size_bytes": 153
+        },
+        "network_notes.txt": {
+            "sha256": "b9e8e4ca39b85cc994c5250d6060563700cfff5b91bf4614dbf74a3eb0e2abb6",
+            "size_bytes": 106
+        }
+    }
+}
